@@ -1,0 +1,36 @@
+name: Sync Prompts from PromptPins.in
+
+on:
+  schedule:
+    - cron: '0 */6 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Sync latest prompts from promptpins.in sitemap
+        run: python scripts/sync_from_sitemap.py
+
+      - name: Commit and push updated prompt index
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add README.md LATEST-PROMPTS.md
+          if ! git diff --cached --quiet; then
+            git commit -m "Auto-sync latest prompts from promptpins.in"
+            git push
+          else
+            echo "No prompt changes to commit."
+          fi
