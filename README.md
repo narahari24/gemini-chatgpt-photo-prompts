@@ -1,7 +1,7 @@
 # Gemini & ChatGPT Photo Editing Prompts (2026–2027)
 
 [![PromptPins](https://img.shields.io/badge/Live%20Gallery-PromptPins.in-4f46e5?style=for-the-badge)](https://promptpins.in/)
-[![Prompts](https://img.shields.io/badge/Free%20Prompts-183%20Tested-10b981?style=for-the-badge)](https://promptpins.in/prompts/)
+[![Prompts](https://img.shields.io/badge/Free%20Prompts-184%20Tested-10b981?style=for-the-badge)](https://promptpins.in/prompts/)
 [![Languages](https://img.shields.io/badge/Languages-English%20%2B%20Hindi-f59e0b?style=for-the-badge)](https://promptpins.in/)
 
 A curated, open-access collection of tested **copy-and-paste AI photo editing and portrait generation prompts** with **facial identity preservation**—engineered for **Google Gemini**, **ChatGPT (GPT Image)**, **Midjourney**, and **Flux**.
@@ -13,10 +13,11 @@ A curated, open-access collection of tested **copy-and-paste AI photo editing an
 ## Latest Prompts (Auto-Synced)
 
 <!-- LATEST_PROMPTS:START -->
-Browse the newest **10** of **183** tested prompts (full catalog in [LATEST-PROMPTS.md](./LATEST-PROMPTS.md)):
+Browse the newest **10** of **184** tested prompts (full catalog in [LATEST-PROMPTS.md](./LATEST-PROMPTS.md)):
 
 | Prompt | Updated |
 | :--- | :--- |
+| [Expressive Mixed-Media Portrait Prompt for AI Art Generation](https://promptpins.in/prompt/expressive-mixed-media-portrait-prompt-for-ai-art-generation/) | 2026-12-21 |
 | [Ultra-Realistic New Year 2027 Portrait Prompt \| AI Photo Editing for Boys](https://promptpins.in/prompt/ultra-realistic-new-year-2027-portrait-prompt-ai-photo-editing-for-boys/) | 2026-12-21 |
 | [Ultra-Realistic Romantic Couple Photo Prompt with Face and Outfit Preservation](https://promptpins.in/prompt/ultra-realistic-romantic-couple-photo-prompt-with-face-and-outfit-preservation/) | 2026-12-21 |
 | [Ultra-Realistic Romantic Motorcycle Poster AI Prompt \| Face Preservation](https://promptpins.in/prompt/ultra-realistic-romantic-motorcycle-poster-ai-prompt-face-preservation/) | 2026-12-21 |
@@ -26,7 +27,6 @@ Browse the newest **10** of **183** tested prompts (full catalog in [LATEST-PROM
 | [AI Photo Editing Prompt: Heavy-Impasto Portrait with Gold Leaf and Floral Artistry](https://promptpins.in/prompt/ai-photo-editing-prompt-heavy-impasto-portrait-with-gold-leaf-and-floral-artistry/) | 2026-12-21 |
 | [Photorealistic Golden Hour Coastal Fine-Art Photography Prompt - Indian Woman Beach Portrait](https://promptpins.in/prompt/photorealistic-golden-hour-coastal-fine-art-photography-prompt-indian-woman-beach-portrait/) | 2026-12-21 |
 | [Ultra-Realistic Bengali Couple Portrait Prompt for AI Image Generation](https://promptpins.in/prompt/ultra-realistic-bengali-couple-portrait-prompt-for-ai-image-generation/) | 2026-12-21 |
-| [Premium New Year Portrait Prompt: Man in Mustard Field Golden Sunrise 2027](https://promptpins.in/prompt/premium-new-year-portrait-prompt-man-in-mustard-field-golden-sunrise-2027/) | 2026-12-21 |
 <!-- LATEST_PROMPTS:END -->
 
 ---
