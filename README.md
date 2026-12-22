@@ -17,16 +17,16 @@ Browse the newest **10** of **184** tested prompts (full catalog in [LATEST-PROM
 
 | Prompt | Updated |
 | :--- | :--- |
-| [Expressive Mixed-Media Portrait Prompt for AI Art Generation](https://promptpins.in/prompt/expressive-mixed-media-portrait-prompt-for-ai-art-generation/) | 2026-12-21 |
-| [Ultra-Realistic New Year 2027 Portrait Prompt \| AI Photo Editing for Boys](https://promptpins.in/prompt/ultra-realistic-new-year-2027-portrait-prompt-ai-photo-editing-for-boys/) | 2026-12-21 |
-| [Ultra-Realistic Romantic Couple Photo Prompt with Face and Outfit Preservation](https://promptpins.in/prompt/ultra-realistic-romantic-couple-photo-prompt-with-face-and-outfit-preservation/) | 2026-12-21 |
-| [Ultra-Realistic Romantic Motorcycle Poster AI Prompt \| Face Preservation](https://promptpins.in/prompt/ultra-realistic-romantic-motorcycle-poster-ai-prompt-face-preservation/) | 2026-12-21 |
-| [Photorealistic Indian Woman Double Exposure Portrait Prompt for AI Art](https://promptpins.in/prompt/photorealistic-indian-woman-double-exposure-portrait-prompt-for-ai-art/) | 2026-12-21 |
-| [Ultra-Low Angle Sneaker Wormeye Shot Beautiful Woman Saree Pink Blouse Blue Sky Santorini](https://promptpins.in/prompt/ultra-low-angle-sneaker-wormeye-shot-beautiful-woman-saree-pink-blouse-blue-sky-santorini/) | 2026-12-21 |
-| [Ultra-Realistic Winter Fashion Photoshoot AI Prompt with Face Preservation](https://promptpins.in/prompt/ultra-realistic-winter-fashion-photoshoot-ai-prompt-with-face-preservation/) | 2026-12-21 |
-| [AI Photo Editing Prompt: Heavy-Impasto Portrait with Gold Leaf and Floral Artistry](https://promptpins.in/prompt/ai-photo-editing-prompt-heavy-impasto-portrait-with-gold-leaf-and-floral-artistry/) | 2026-12-21 |
-| [Photorealistic Golden Hour Coastal Fine-Art Photography Prompt - Indian Woman Beach Portrait](https://promptpins.in/prompt/photorealistic-golden-hour-coastal-fine-art-photography-prompt-indian-woman-beach-portrait/) | 2026-12-21 |
-| [Ultra-Realistic Bengali Couple Portrait Prompt for AI Image Generation](https://promptpins.in/prompt/ultra-realistic-bengali-couple-portrait-prompt-for-ai-image-generation/) | 2026-12-21 |
+| [Expressive Mixed-Media Portrait Prompt for AI Art Generation](https://promptpins.in/prompt/expressive-mixed-media-portrait-prompt-for-ai-art-generation/) | 2026-12-22 |
+| [Ultra-Realistic New Year 2027 Portrait Prompt \| AI Photo Editing for Boys](https://promptpins.in/prompt/ultra-realistic-new-year-2027-portrait-prompt-ai-photo-editing-for-boys/) | 2026-12-22 |
+| [Ultra-Realistic Romantic Couple Photo Prompt with Face and Outfit Preservation](https://promptpins.in/prompt/ultra-realistic-romantic-couple-photo-prompt-with-face-and-outfit-preservation/) | 2026-12-22 |
+| [Ultra-Realistic Romantic Motorcycle Poster AI Prompt \| Face Preservation](https://promptpins.in/prompt/ultra-realistic-romantic-motorcycle-poster-ai-prompt-face-preservation/) | 2026-12-22 |
+| [Photorealistic Indian Woman Double Exposure Portrait Prompt for AI Art](https://promptpins.in/prompt/photorealistic-indian-woman-double-exposure-portrait-prompt-for-ai-art/) | 2026-12-22 |
+| [Ultra-Low Angle Sneaker Wormeye Shot Beautiful Woman Saree Pink Blouse Blue Sky Santorini](https://promptpins.in/prompt/ultra-low-angle-sneaker-wormeye-shot-beautiful-woman-saree-pink-blouse-blue-sky-santorini/) | 2026-12-22 |
+| [Ultra-Realistic Winter Fashion Photoshoot AI Prompt with Face Preservation](https://promptpins.in/prompt/ultra-realistic-winter-fashion-photoshoot-ai-prompt-with-face-preservation/) | 2026-12-22 |
+| [AI Photo Editing Prompt: Heavy-Impasto Portrait with Gold Leaf and Floral Artistry](https://promptpins.in/prompt/ai-photo-editing-prompt-heavy-impasto-portrait-with-gold-leaf-and-floral-artistry/) | 2026-12-22 |
+| [Photorealistic Golden Hour Coastal Fine-Art Photography Prompt - Indian Woman Beach Portrait](https://promptpins.in/prompt/photorealistic-golden-hour-coastal-fine-art-photography-prompt-indian-woman-beach-portrait/) | 2026-12-22 |
+| [Ultra-Realistic Bengali Couple Portrait Prompt for AI Image Generation](https://promptpins.in/prompt/ultra-realistic-bengali-couple-portrait-prompt-for-ai-image-generation/) | 2026-12-22 |
 <!-- LATEST_PROMPTS:END -->
 
 ---
