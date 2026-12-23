@@ -17,13 +17,13 @@ Browse the newest **10** of **186** tested prompts (full catalog in [LATEST-PROM
 
 | Prompt | Updated |
 | :--- | :--- |
-| [AI Photo Editing Prompt: Photorealistic Office Portrait with Black Textured Jacket](https://promptpins.in/prompt/ai-photo-editing-prompt-photorealistic-office-portrait-with-black-textured-jacket/) | 2026-12-22 |
-| [Ultra-realistic 8K HDR AI Prompt: Confident Man with White Cat in Snowy Forest](https://promptpins.in/prompt/ultra-realistic-8k-hdr-ai-prompt-confident-man-with-white-cat-in-snowy-forest/) | 2026-12-22 |
+| [AI Photo Editing Prompt: Photorealistic Office Portrait with Black Textured Jacket](https://promptpins.in/prompt/ai-photo-editing-prompt-photorealistic-office-portrait-with-black-textured-jacket/) | 2026-12-23 |
+| [Ultra-realistic 8K HDR AI Prompt: Confident Man with White Cat in Snowy Forest](https://promptpins.in/prompt/ultra-realistic-8k-hdr-ai-prompt-confident-man-with-white-cat-in-snowy-forest/) | 2026-12-23 |
 | [Expressive Mixed-Media Portrait Prompt for AI Art Generation](https://promptpins.in/prompt/expressive-mixed-media-portrait-prompt-for-ai-art-generation/) | 2026-12-22 |
 | [Ultra-Realistic New Year 2027 Portrait Prompt \| AI Photo Editing for Boys](https://promptpins.in/prompt/ultra-realistic-new-year-2027-portrait-prompt-ai-photo-editing-for-boys/) | 2026-12-22 |
 | [Ultra-Realistic Romantic Couple Photo Prompt with Face and Outfit Preservation](https://promptpins.in/prompt/ultra-realistic-romantic-couple-photo-prompt-with-face-and-outfit-preservation/) | 2026-12-22 |
-| [Ultra-Realistic Romantic Motorcycle Poster AI Prompt \| Face Preservation](https://promptpins.in/prompt/ultra-realistic-romantic-motorcycle-poster-ai-prompt-face-preservation/) | 2026-12-22 |
-| [Photorealistic Indian Woman Double Exposure Portrait Prompt for AI Art](https://promptpins.in/prompt/photorealistic-indian-woman-double-exposure-portrait-prompt-for-ai-art/) | 2026-12-22 |
+| [Ultra-Realistic Romantic Motorcycle Poster AI Prompt \| Face Preservation](https://promptpins.in/prompt/ultra-realistic-romantic-motorcycle-poster-ai-prompt-face-preservation/) | 2026-12-23 |
+| [Photorealistic Indian Woman Double Exposure Portrait Prompt for AI Art](https://promptpins.in/prompt/photorealistic-indian-woman-double-exposure-portrait-prompt-for-ai-art/) | 2026-12-23 |
 | [Ultra-Low Angle Sneaker Wormeye Shot Beautiful Woman Saree Pink Blouse Blue Sky Santorini](https://promptpins.in/prompt/ultra-low-angle-sneaker-wormeye-shot-beautiful-woman-saree-pink-blouse-blue-sky-santorini/) | 2026-12-22 |
 | [Ultra-Realistic Winter Fashion Photoshoot AI Prompt with Face Preservation](https://promptpins.in/prompt/ultra-realistic-winter-fashion-photoshoot-ai-prompt-with-face-preservation/) | 2026-12-22 |
 | [AI Photo Editing Prompt: Heavy-Impasto Portrait with Gold Leaf and Floral Artistry](https://promptpins.in/prompt/ai-photo-editing-prompt-heavy-impasto-portrait-with-gold-leaf-and-floral-artistry/) | 2026-12-22 |
