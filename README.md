@@ -1,7 +1,7 @@
 # Gemini & ChatGPT Photo Editing Prompts (2026–2027)
 
 [![PromptPins](https://img.shields.io/badge/Live%20Gallery-PromptPins.in-4f46e5?style=for-the-badge)](https://promptpins.in/)
-[![Prompts](https://img.shields.io/badge/Free%20Prompts-186%20Tested-10b981?style=for-the-badge)](https://promptpins.in/prompts/)
+[![Prompts](https://img.shields.io/badge/Free%20Prompts-191%20Tested-10b981?style=for-the-badge)](https://promptpins.in/prompts/)
 [![Languages](https://img.shields.io/badge/Languages-English%20%2B%20Hindi-f59e0b?style=for-the-badge)](https://promptpins.in/)
 
 A curated, open-access collection of tested **copy-and-paste AI photo editing and portrait generation prompts** with **facial identity preservation**—engineered for **Google Gemini**, **ChatGPT (GPT Image)**, **Midjourney**, and **Flux**.
@@ -13,20 +13,20 @@ A curated, open-access collection of tested **copy-and-paste AI photo editing an
 ## Latest Prompts (Auto-Synced)
 
 <!-- LATEST_PROMPTS:START -->
-Browse the newest **10** of **186** tested prompts (full catalog in [LATEST-PROMPTS.md](./LATEST-PROMPTS.md)):
+Browse the newest **10** of **191** tested prompts (full catalog in [LATEST-PROMPTS.md](./LATEST-PROMPTS.md)):
 
 | Prompt | Updated |
 | :--- | :--- |
+| [Triple Composition Portrait Prompt: Ivory Saree Woman with White Flowers](https://promptpins.in/prompt/triple-composition-portrait-prompt-ivory-saree-woman-with-white-flowers/) | 2026-12-23 |
+| [Ultra-Realistic Indian Couple Portrait Prompt \| AI Photo Editing Guide](https://promptpins.in/prompt/ultra-realistic-indian-couple-portrait-prompt-ai-photo-editing-guide/) | 2026-12-23 |
+| [Photorealistic Double Exposure Portrait Woman Walking Water Blue Splash](https://promptpins.in/prompt/photorealistic-double-exposure-portrait-woman-walking-water-blue-splash/) | 2026-12-23 |
+| [Ultra-Realistic Romantic Couple AI Photo Editing Prompt \| Burgundy Outfit Couple](https://promptpins.in/prompt/ultra-realistic-romantic-couple-ai-photo-editing-prompt-burgundy-outfit-couple/) | 2026-12-23 |
+| [Ultra-Realistic 8K HDR Prompt: Brown Gradient Sweater Man in Cherry Blossom Garden](https://promptpins.in/prompt/ultra-realistic-8k-hdr-prompt-brown-gradient-sweater-man-in-cherry-blossom-garden/) | 2026-12-23 |
 | [AI Photo Editing Prompt: Photorealistic Office Portrait with Black Textured Jacket](https://promptpins.in/prompt/ai-photo-editing-prompt-photorealistic-office-portrait-with-black-textured-jacket/) | 2026-12-23 |
 | [Ultra-realistic 8K HDR AI Prompt: Confident Man with White Cat in Snowy Forest](https://promptpins.in/prompt/ultra-realistic-8k-hdr-ai-prompt-confident-man-with-white-cat-in-snowy-forest/) | 2026-12-23 |
 | [Expressive Mixed-Media Portrait Prompt for AI Art Generation](https://promptpins.in/prompt/expressive-mixed-media-portrait-prompt-for-ai-art-generation/) | 2026-12-22 |
-| [Ultra-Realistic New Year 2027 Portrait Prompt \| AI Photo Editing for Boys](https://promptpins.in/prompt/ultra-realistic-new-year-2027-portrait-prompt-ai-photo-editing-for-boys/) | 2026-12-22 |
+| [Ultra-Realistic New Year 2027 Portrait Prompt \| AI Photo Editing for Boys](https://promptpins.in/prompt/ultra-realistic-new-year-2027-portrait-prompt-ai-photo-editing-for-boys/) | 2026-12-23 |
 | [Ultra-Realistic Romantic Couple Photo Prompt with Face and Outfit Preservation](https://promptpins.in/prompt/ultra-realistic-romantic-couple-photo-prompt-with-face-and-outfit-preservation/) | 2026-12-22 |
-| [Ultra-Realistic Romantic Motorcycle Poster AI Prompt \| Face Preservation](https://promptpins.in/prompt/ultra-realistic-romantic-motorcycle-poster-ai-prompt-face-preservation/) | 2026-12-23 |
-| [Photorealistic Indian Woman Double Exposure Portrait Prompt for AI Art](https://promptpins.in/prompt/photorealistic-indian-woman-double-exposure-portrait-prompt-for-ai-art/) | 2026-12-23 |
-| [Ultra-Low Angle Sneaker Wormeye Shot Beautiful Woman Saree Pink Blouse Blue Sky Santorini](https://promptpins.in/prompt/ultra-low-angle-sneaker-wormeye-shot-beautiful-woman-saree-pink-blouse-blue-sky-santorini/) | 2026-12-22 |
-| [Ultra-Realistic Winter Fashion Photoshoot AI Prompt with Face Preservation](https://promptpins.in/prompt/ultra-realistic-winter-fashion-photoshoot-ai-prompt-with-face-preservation/) | 2026-12-22 |
-| [AI Photo Editing Prompt: Heavy-Impasto Portrait with Gold Leaf and Floral Artistry](https://promptpins.in/prompt/ai-photo-editing-prompt-heavy-impasto-portrait-with-gold-leaf-and-floral-artistry/) | 2026-12-22 |
 <!-- LATEST_PROMPTS:END -->
 
 ---
