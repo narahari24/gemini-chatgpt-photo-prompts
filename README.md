@@ -1,7 +1,7 @@
 # Gemini & ChatGPT Photo Editing Prompts (2026–2027)
 
 [![PromptPins](https://img.shields.io/badge/Live%20Gallery-PromptPins.in-4f46e5?style=for-the-badge)](https://promptpins.in/)
-[![Prompts](https://img.shields.io/badge/Free%20Prompts-195%20Tested-10b981?style=for-the-badge)](https://promptpins.in/prompts/)
+[![Prompts](https://img.shields.io/badge/Free%20Prompts-199%20Tested-10b981?style=for-the-badge)](https://promptpins.in/prompts/)
 [![Languages](https://img.shields.io/badge/Languages-English%20%2B%20Hindi-f59e0b?style=for-the-badge)](https://promptpins.in/)
 
 A curated, open-access collection of tested **copy-and-paste AI photo editing and portrait generation prompts** with **facial identity preservation**—engineered for **Google Gemini**, **ChatGPT (GPT Image)**, **Midjourney**, and **Flux**.
@@ -13,7 +13,7 @@ A curated, open-access collection of tested **copy-and-paste AI photo editing an
 ## Latest Prompts (Auto-Synced)
 
 <!-- LATEST_PROMPTS:START -->
-Browse the newest **10** of **195** tested prompts (full catalog in [LATEST-PROMPTS.md](./LATEST-PROMPTS.md)):
+Browse the newest **10** of **199** tested prompts (full catalog in [LATEST-PROMPTS.md](./LATEST-PROMPTS.md)):
 
 | Prompt | Updated |
 | :--- | :--- |
@@ -21,12 +21,12 @@ Browse the newest **10** of **195** tested prompts (full catalog in [LATEST-PROM
 | [Ultra-Realistic Indian Couple Portrait Prompt \| AI Photo Editing](https://promptpins.in/prompt/ultra-realistic-indian-couple-portrait-prompt-ai-photo-editing/) | 2026-12-24 |
 | [Ultra-Realistic 8K HDR Portrait Prompt: Confident Man in Green Stripe Polo at Sunset Park](https://promptpins.in/prompt/ultra-realistic-8k-hdr-portrait-prompt-confident-man-in-green-stripe-polo-at-sunset-park/) | 2026-12-24 |
 | [Romantic Couple Heart Pose Photorealistic Prompt for AI Image Generation](https://promptpins.in/prompt/romantic-couple-heart-pose-photorealistic-prompt-for-ai-image-generation/) | 2026-12-24 |
+| [Happy Makar Sankranti Custom Name Rooftop Kite Poster AI Photo Prompt (Template)](https://promptpins.in/prompt/makar-sankranti-custom-name-kite-festival-poster-ai-photo-prompt/) | 2026-12-24 |
+| [Makar Sankranti Black & Gold Silk Saree Haldi-Kumkum AI Photo Prompt for Girls](https://promptpins.in/prompt/makar-sankranti-black-silk-saree-haldi-kumkum-ai-photo-prompt-for-girls/) | 2026-12-24 |
+| [Makar Sankranti & Pongal Ivory Silk Kurta Veshti Courtyard AI Photo Prompt for Boys](https://promptpins.in/prompt/makar-sankranti-pongal-traditional-courtyard-ai-photo-prompt-for-boys/) | 2026-12-24 |
+| [Makar Sankranti Sunset Rooftop Couple Portrait with Kites, Fairy Lights & Rangoli](https://promptpins.in/prompt/makar-sankranti-sunset-rooftop-couple-portrait-with-kites-and-rangoli/) | 2026-12-24 |
 | [Triple Composition Portrait Prompt: Ivory Saree Woman with White Flowers](https://promptpins.in/prompt/triple-composition-portrait-prompt-ivory-saree-woman-with-white-flowers/) | 2026-12-23 |
 | [Ultra-Realistic Indian Couple Portrait Prompt \| AI Photo Editing Guide](https://promptpins.in/prompt/ultra-realistic-indian-couple-portrait-prompt-ai-photo-editing-guide/) | 2026-12-24 |
-| [Photorealistic Double Exposure Portrait Woman Walking Water Blue Splash](https://promptpins.in/prompt/photorealistic-double-exposure-portrait-woman-walking-water-blue-splash/) | 2026-12-24 |
-| [Ultra-Realistic Romantic Couple AI Photo Editing Prompt \| Burgundy Outfit Couple](https://promptpins.in/prompt/ultra-realistic-romantic-couple-ai-photo-editing-prompt-burgundy-outfit-couple/) | 2026-12-23 |
-| [Ultra-Realistic 8K HDR Prompt: Brown Gradient Sweater Man in Cherry Blossom Garden](https://promptpins.in/prompt/ultra-realistic-8k-hdr-prompt-brown-gradient-sweater-man-in-cherry-blossom-garden/) | 2026-12-24 |
-| [AI Photo Editing Prompt: Photorealistic Office Portrait with Black Textured Jacket](https://promptpins.in/prompt/ai-photo-editing-prompt-photorealistic-office-portrait-with-black-textured-jacket/) | 2026-12-24 |
 <!-- LATEST_PROMPTS:END -->
 
 ---
