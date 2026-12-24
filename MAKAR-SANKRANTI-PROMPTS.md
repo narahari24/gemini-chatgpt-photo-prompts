@@ -33,6 +33,42 @@ Use the uploaded reference photos of the couple. Preserve both faces, natural sm
 
 ---
 
+## 4. Happy Makar Sankranti Custom Name Rooftop Poster (Boys & Girls Template)
+> **Live Preview & Step-by-Step Guide:** [View on PromptPins](https://promptpins.in/prompt/makar-sankranti-custom-name-kite-festival-poster-ai-photo-prompt/)
+
+```text
+Use the uploaded reference photo. Preserve my exact face, facial features, skin tone, smile, and hairstyle identically without altering or smoothing facial identity. Create a photorealistic golden-hour Makar Sankranti festival poster portrait standing on an Indian heritage rooftop terrace decorated with fresh orange and yellow marigold garlands and mango leaves. I am wearing a crisp saffron-orange embroidered cotton-silk kurta with a neat white stole over one shoulder, holding a vibrant colorful diamond paper kite (patang) in one hand and a wooden charkhi spool in the other while smiling happily. Colorful kites fly across the warm golden sunset sky behind me. Clean embossed golden calligraphy typography near the top sky reads 'HAPPY MAKAR SANKRANTI', and glowing gold typography near the bottom center reads '[YOUR NAME]'. Captured on 85mm f/1.4 DSLR lens, natural sunset rim light, 8K realistic festive photography. --ar 3:4
+```
+
+---
+
+## 5. Black & Gold Paithani Silk Saree Haldi-Kumkum Portrait (Girls)
+> **Live Preview & Step-by-Step Guide:** [View on PromptPins](https://promptpins.in/prompt/makar-sankranti-black-silk-saree-haldi-kumkum-ai-photo-prompt-for-girls/)
+
+```text
+Use the uploaded reference photo. Preserve my exact face, facial structure, natural skin tone, eyes, and warm smile identically without altering or smoothing my features. Create an ultra-realistic morning-sunlight Makar Sankranti Haldi-Kumkum festival portrait of an Indian woman standing in a traditional stone-and-wood Indian heritage courtyard decorated with fresh green mango leaf torans, marigold garlands, and colorful floor rangoli. She wears a rich black and gold Paithani silk saree with intricate gold zari borders and delicate peacock motifs, traditional gold jhumka earrings, green glass bangles, a tiny red bindi, and fresh white jasmine gajra flowers in her hair. She smiles warmly while holding a polished brass platter filled with sesame tilgul laddoos, tiny haldi-kumkum bowls, and fresh marigold flowers. Soft natural sunlight streaming across the courtyard, shot on 85mm f/1.4 portrait lens, authentic editorial 8K Indian festival photography. --ar 3:4
+```
+
+---
+
+## 6. South Indian Makar Sankranti & Pongal Courtyard Portrait (Boys)
+> **Live Preview & Step-by-Step Guide:** [View on PromptPins](https://promptpins.in/prompt/makar-sankranti-pongal-traditional-courtyard-ai-photo-prompt-for-boys/)
+
+```text
+Use the uploaded reference photo. Maintain my exact facial structure, beard, hairstyle, skin tone, and natural joyful expression identically without modifying my face. Create an ultra-realistic morning-sunlight Makar Sankranti and Pongal festival portrait of a South Indian man standing barefoot in a sunlit traditional carved-pillar heritage courtyard adorned with fresh mango leaf torans, crisp white geometric muggulu kolam rangoli decorated with marigold flowers on the stone floor, tied tall green sugarcane stalks, and a traditional decorated brass Pongal pot steaming warmly over a festive hearth beside him. He wears a tailored ivory-cream gold-bordered raw silk kurta and a crisp white traditional veshti (dhoti) with a gold zari border. Shot on 85mm f/1.4 portrait lens, warm natural daylight, authentic South Indian harvest festival editorial 8K photography. --ar 3:4
+```
+
+---
+
+## 7. Sunset Rooftop Makar Sankranti Couple Portrait (Marigold & Fairy Lights)
+> **Live Preview & Step-by-Step Guide:** [View on PromptPins](https://promptpins.in/prompt/makar-sankranti-sunset-rooftop-couple-portrait-with-kites-and-rangoli/)
+
+```text
+Use the uploaded reference photos of both partners. Preserve both exact faces, smiles, skin tones, hair, and facial identities faithfully without altering features. Create a romantic golden-sunset Makar Sankranti / Uttarayan couple portrait standing together on an Indian heritage stone rooftop terrace decorated with orange and yellow marigold garlands, warm glowing string fairy lights along the parapet, and colorful floor rangoli overlooking an old city skyline filled with distant kites silhouettes against an amber-gold sunset sky. The man wears a tailored maroon Nehru jacket over a cream linen kurta while holding a taut kite string raised high; beside him, the woman wears an emerald-green and gold traditional silk saree with gold jhumka earrings, holding a colorful wooden charkhi kite spool and looking warmly up at him with a joyful candid smile. Shot on 85mm f/1.8 lens, warm golden-hour rim light, ultra-realistic 8K couple photography. --ar 3:4
+```
+
+---
+
 ## Regional Customization Tips (Pongal / Lohri / Maharashtra Sankranti)
 - **Maharashtra Black Saree / Kurta Look:** Replace `"yellow and magenta"` with `"traditional black and gold silk saree with delicate haldi-kumkum bangles"`.
 - **South Indian Pongal Variant:** Add `"decorated overflowing clay Pongal pot with fresh sugarcane stalks and intricate white muggulu rangoli on the courtyard floor"`.
