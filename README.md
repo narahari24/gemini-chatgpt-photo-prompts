@@ -18,10 +18,10 @@ Browse the newest **10** of **191** tested prompts (full catalog in [LATEST-PROM
 | Prompt | Updated |
 | :--- | :--- |
 | [Triple Composition Portrait Prompt: Ivory Saree Woman with White Flowers](https://promptpins.in/prompt/triple-composition-portrait-prompt-ivory-saree-woman-with-white-flowers/) | 2026-12-23 |
-| [Ultra-Realistic Indian Couple Portrait Prompt \| AI Photo Editing Guide](https://promptpins.in/prompt/ultra-realistic-indian-couple-portrait-prompt-ai-photo-editing-guide/) | 2026-12-23 |
-| [Photorealistic Double Exposure Portrait Woman Walking Water Blue Splash](https://promptpins.in/prompt/photorealistic-double-exposure-portrait-woman-walking-water-blue-splash/) | 2026-12-23 |
+| [Ultra-Realistic Indian Couple Portrait Prompt \| AI Photo Editing Guide](https://promptpins.in/prompt/ultra-realistic-indian-couple-portrait-prompt-ai-photo-editing-guide/) | 2026-12-24 |
+| [Photorealistic Double Exposure Portrait Woman Walking Water Blue Splash](https://promptpins.in/prompt/photorealistic-double-exposure-portrait-woman-walking-water-blue-splash/) | 2026-12-24 |
 | [Ultra-Realistic Romantic Couple AI Photo Editing Prompt \| Burgundy Outfit Couple](https://promptpins.in/prompt/ultra-realistic-romantic-couple-ai-photo-editing-prompt-burgundy-outfit-couple/) | 2026-12-23 |
-| [Ultra-Realistic 8K HDR Prompt: Brown Gradient Sweater Man in Cherry Blossom Garden](https://promptpins.in/prompt/ultra-realistic-8k-hdr-prompt-brown-gradient-sweater-man-in-cherry-blossom-garden/) | 2026-12-23 |
+| [Ultra-Realistic 8K HDR Prompt: Brown Gradient Sweater Man in Cherry Blossom Garden](https://promptpins.in/prompt/ultra-realistic-8k-hdr-prompt-brown-gradient-sweater-man-in-cherry-blossom-garden/) | 2026-12-24 |
 | [AI Photo Editing Prompt: Photorealistic Office Portrait with Black Textured Jacket](https://promptpins.in/prompt/ai-photo-editing-prompt-photorealistic-office-portrait-with-black-textured-jacket/) | 2026-12-23 |
 | [Ultra-realistic 8K HDR AI Prompt: Confident Man with White Cat in Snowy Forest](https://promptpins.in/prompt/ultra-realistic-8k-hdr-ai-prompt-confident-man-with-white-cat-in-snowy-forest/) | 2026-12-23 |
 | [Expressive Mixed-Media Portrait Prompt for AI Art Generation](https://promptpins.in/prompt/expressive-mixed-media-portrait-prompt-for-ai-art-generation/) | 2026-12-22 |
