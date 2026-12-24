@@ -1,7 +1,7 @@
 # Gemini & ChatGPT Photo Editing Prompts (2026–2027)
 
 [![PromptPins](https://img.shields.io/badge/Live%20Gallery-PromptPins.in-4f46e5?style=for-the-badge)](https://promptpins.in/)
-[![Prompts](https://img.shields.io/badge/Free%20Prompts-191%20Tested-10b981?style=for-the-badge)](https://promptpins.in/prompts/)
+[![Prompts](https://img.shields.io/badge/Free%20Prompts-195%20Tested-10b981?style=for-the-badge)](https://promptpins.in/prompts/)
 [![Languages](https://img.shields.io/badge/Languages-English%20%2B%20Hindi-f59e0b?style=for-the-badge)](https://promptpins.in/)
 
 A curated, open-access collection of tested **copy-and-paste AI photo editing and portrait generation prompts** with **facial identity preservation**—engineered for **Google Gemini**, **ChatGPT (GPT Image)**, **Midjourney**, and **Flux**.
@@ -13,20 +13,20 @@ A curated, open-access collection of tested **copy-and-paste AI photo editing an
 ## Latest Prompts (Auto-Synced)
 
 <!-- LATEST_PROMPTS:START -->
-Browse the newest **10** of **191** tested prompts (full catalog in [LATEST-PROMPTS.md](./LATEST-PROMPTS.md)):
+Browse the newest **10** of **195** tested prompts (full catalog in [LATEST-PROMPTS.md](./LATEST-PROMPTS.md)):
 
 | Prompt | Updated |
 | :--- | :--- |
+| [AI Photo Editing Prompt: Luxury High-Fashion Portrait with Crystal Studio Background](https://promptpins.in/prompt/ai-photo-editing-prompt-luxury-high-fashion-portrait-with-crystal-studio-background/) | 2026-12-24 |
+| [Ultra-Realistic Indian Couple Portrait Prompt \| AI Photo Editing](https://promptpins.in/prompt/ultra-realistic-indian-couple-portrait-prompt-ai-photo-editing/) | 2026-12-24 |
+| [Ultra-Realistic 8K HDR Portrait Prompt: Confident Man in Green Stripe Polo at Sunset Park](https://promptpins.in/prompt/ultra-realistic-8k-hdr-portrait-prompt-confident-man-in-green-stripe-polo-at-sunset-park/) | 2026-12-24 |
+| [Romantic Couple Heart Pose Photorealistic Prompt for AI Image Generation](https://promptpins.in/prompt/romantic-couple-heart-pose-photorealistic-prompt-for-ai-image-generation/) | 2026-12-24 |
 | [Triple Composition Portrait Prompt: Ivory Saree Woman with White Flowers](https://promptpins.in/prompt/triple-composition-portrait-prompt-ivory-saree-woman-with-white-flowers/) | 2026-12-23 |
 | [Ultra-Realistic Indian Couple Portrait Prompt \| AI Photo Editing Guide](https://promptpins.in/prompt/ultra-realistic-indian-couple-portrait-prompt-ai-photo-editing-guide/) | 2026-12-24 |
 | [Photorealistic Double Exposure Portrait Woman Walking Water Blue Splash](https://promptpins.in/prompt/photorealistic-double-exposure-portrait-woman-walking-water-blue-splash/) | 2026-12-24 |
 | [Ultra-Realistic Romantic Couple AI Photo Editing Prompt \| Burgundy Outfit Couple](https://promptpins.in/prompt/ultra-realistic-romantic-couple-ai-photo-editing-prompt-burgundy-outfit-couple/) | 2026-12-23 |
 | [Ultra-Realistic 8K HDR Prompt: Brown Gradient Sweater Man in Cherry Blossom Garden](https://promptpins.in/prompt/ultra-realistic-8k-hdr-prompt-brown-gradient-sweater-man-in-cherry-blossom-garden/) | 2026-12-24 |
-| [AI Photo Editing Prompt: Photorealistic Office Portrait with Black Textured Jacket](https://promptpins.in/prompt/ai-photo-editing-prompt-photorealistic-office-portrait-with-black-textured-jacket/) | 2026-12-23 |
-| [Ultra-realistic 8K HDR AI Prompt: Confident Man with White Cat in Snowy Forest](https://promptpins.in/prompt/ultra-realistic-8k-hdr-ai-prompt-confident-man-with-white-cat-in-snowy-forest/) | 2026-12-23 |
-| [Expressive Mixed-Media Portrait Prompt for AI Art Generation](https://promptpins.in/prompt/expressive-mixed-media-portrait-prompt-for-ai-art-generation/) | 2026-12-22 |
-| [Ultra-Realistic New Year 2027 Portrait Prompt \| AI Photo Editing for Boys](https://promptpins.in/prompt/ultra-realistic-new-year-2027-portrait-prompt-ai-photo-editing-for-boys/) | 2026-12-23 |
-| [Ultra-Realistic Romantic Couple Photo Prompt with Face and Outfit Preservation](https://promptpins.in/prompt/ultra-realistic-romantic-couple-photo-prompt-with-face-and-outfit-preservation/) | 2026-12-22 |
+| [AI Photo Editing Prompt: Photorealistic Office Portrait with Black Textured Jacket](https://promptpins.in/prompt/ai-photo-editing-prompt-photorealistic-office-portrait-with-black-textured-jacket/) | 2026-12-24 |
 <!-- LATEST_PROMPTS:END -->
 
 ---
