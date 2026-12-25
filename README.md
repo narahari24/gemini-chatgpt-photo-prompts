@@ -1,7 +1,7 @@
 # Gemini & ChatGPT Photo Editing Prompts (2026–2027)
 
 [![PromptPins](https://img.shields.io/badge/Live%20Gallery-PromptPins.in-4f46e5?style=for-the-badge)](https://promptpins.in/)
-[![Prompts](https://img.shields.io/badge/Free%20Prompts-199%20Tested-10b981?style=for-the-badge)](https://promptpins.in/prompts/)
+[![Prompts](https://img.shields.io/badge/Free%20Prompts-205%20Tested-10b981?style=for-the-badge)](https://promptpins.in/prompts/)
 [![Languages](https://img.shields.io/badge/Languages-English%20%2B%20Hindi-f59e0b?style=for-the-badge)](https://promptpins.in/)
 
 A curated, open-access collection of tested **copy-and-paste AI photo editing and portrait generation prompts** with **facial identity preservation**—engineered for **Google Gemini**, **ChatGPT (GPT Image)**, **Midjourney**, and **Flux**.
@@ -13,20 +13,20 @@ A curated, open-access collection of tested **copy-and-paste AI photo editing an
 ## Latest Prompts (Auto-Synced)
 
 <!-- LATEST_PROMPTS:START -->
-Browse the newest **10** of **199** tested prompts (full catalog in [LATEST-PROMPTS.md](./LATEST-PROMPTS.md)):
+Browse the newest **10** of **205** tested prompts (full catalog in [LATEST-PROMPTS.md](./LATEST-PROMPTS.md)):
 
 | Prompt | Updated |
 | :--- | :--- |
+| [AI Photo Editing Prompt: Festive Portrait in Camel Overcoat Next to Red-Gold Sleigh with Santa](https://promptpins.in/prompt/ai-photo-editing-prompt-festive-portrait-in-camel-overcoat-next-to-red-gold-sleigh-with-santa/) | 2026-12-24 |
+| [Burgundy Sweater Santa Portrait AI Photo Editing Prompt for Realistic Mall Selfies](https://promptpins.in/prompt/burgundy-sweater-santa-portrait-ai-photo-editing-prompt-for-realistic-mall-selfies/) | 2026-12-24 |
+| [Midnight Blue Satin Portrait in Luxury Mall with Golden Star Tunnel](https://promptpins.in/prompt/midnight-blue-satin-portrait-in-luxury-mall-with-golden-star-tunnel/) | 2026-12-24 |
+| [AI Photo Editing Prompt: Dark Emerald Velvet Dress Christmas Portrait with Reference Image](https://promptpins.in/prompt/ai-photo-editing-prompt-dark-emerald-velvet-dress-christmas-portrait-with-reference-image/) | 2026-12-24 |
+| [AI Photo Editing Prompt: Blush-Pink Knit Cardigan Mall Portrait with Marshmallow Castle Background](https://promptpins.in/prompt/ai-photo-editing-prompt-blush-pink-knit-cardigan-mall-portrait-with-marshmallow-castle-background/) | 2026-12-24 |
+| [Photorealistic Full-Length Fashion Portrait with Red Christmas Tree in Modern Indian Mall](https://promptpins.in/prompt/photorealistic-full-length-fashion-portrait-with-red-christmas-tree-in-modern-indian-mall/) | 2026-12-24 |
 | [AI Photo Editing Prompt: Luxury High-Fashion Portrait with Crystal Studio Background](https://promptpins.in/prompt/ai-photo-editing-prompt-luxury-high-fashion-portrait-with-crystal-studio-background/) | 2026-12-24 |
 | [Ultra-Realistic Indian Couple Portrait Prompt \| AI Photo Editing](https://promptpins.in/prompt/ultra-realistic-indian-couple-portrait-prompt-ai-photo-editing/) | 2026-12-24 |
 | [Ultra-Realistic 8K HDR Portrait Prompt: Confident Man in Green Stripe Polo at Sunset Park](https://promptpins.in/prompt/ultra-realistic-8k-hdr-portrait-prompt-confident-man-in-green-stripe-polo-at-sunset-park/) | 2026-12-24 |
 | [Romantic Couple Heart Pose Photorealistic Prompt for AI Image Generation](https://promptpins.in/prompt/romantic-couple-heart-pose-photorealistic-prompt-for-ai-image-generation/) | 2026-12-24 |
-| [Happy Makar Sankranti Custom Name Rooftop Kite Poster AI Photo Prompt (Template)](https://promptpins.in/prompt/makar-sankranti-custom-name-kite-festival-poster-ai-photo-prompt/) | 2026-12-24 |
-| [Makar Sankranti Black & Gold Silk Saree Haldi-Kumkum AI Photo Prompt for Girls](https://promptpins.in/prompt/makar-sankranti-black-silk-saree-haldi-kumkum-ai-photo-prompt-for-girls/) | 2026-12-24 |
-| [Makar Sankranti & Pongal Ivory Silk Kurta Veshti Courtyard AI Photo Prompt for Boys](https://promptpins.in/prompt/makar-sankranti-pongal-traditional-courtyard-ai-photo-prompt-for-boys/) | 2026-12-24 |
-| [Makar Sankranti Sunset Rooftop Couple Portrait with Kites, Fairy Lights & Rangoli](https://promptpins.in/prompt/makar-sankranti-sunset-rooftop-couple-portrait-with-kites-and-rangoli/) | 2026-12-24 |
-| [Triple Composition Portrait Prompt: Ivory Saree Woman with White Flowers](https://promptpins.in/prompt/triple-composition-portrait-prompt-ivory-saree-woman-with-white-flowers/) | 2026-12-23 |
-| [Ultra-Realistic Indian Couple Portrait Prompt \| AI Photo Editing Guide](https://promptpins.in/prompt/ultra-realistic-indian-couple-portrait-prompt-ai-photo-editing-guide/) | 2026-12-24 |
 <!-- LATEST_PROMPTS:END -->
 
 ---
