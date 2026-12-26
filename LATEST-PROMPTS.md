@@ -1,6 +1,6 @@
 # Latest & Complete Prompt Directory — PromptPins.in
 
-Auto-synced directory of all **206 published AI photo editing prompts**, **8 categories**, and **6 collections** available with preview images, 1-click copy buttons, and English + Hindi guides on **[PromptPins.in](https://promptpins.in/)**.
+Auto-synced directory of all **206 published AI photo editing prompts**, **7 categories**, and **6 collections** available with preview images, 1-click copy buttons, and English + Hindi guides on **[PromptPins.in](https://promptpins.in/)**.
 
 ---
 
@@ -52,7 +52,6 @@ Auto-synced directory of all **206 published AI photo editing prompts**, **8 cat
 | Category | Fashion Prompts | [Browse](https://promptpins.in/category/fashion/) |
 | Category | Couple Photo Prompts | [Browse](https://promptpins.in/category/couple/) |
 | Category | Cartoon & Anime Prompts | [Browse](https://promptpins.in/category/cartoon-anime/) |
-| Category | Aesthetic Photo Prompts | [Browse](https://promptpins.in/category/aesthetic/) |
 | Category | AI Video Prompts | [Browse](https://promptpins.in/category/ai-video/) |
 
 ---
