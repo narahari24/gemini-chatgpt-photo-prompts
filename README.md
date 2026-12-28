@@ -1,7 +1,7 @@
 # Gemini & ChatGPT Photo Editing Prompts (2026–2027)
 
 [![PromptPins](https://img.shields.io/badge/Live%20Gallery-PromptPins.in-4f46e5?style=for-the-badge)](https://promptpins.in/)
-[![Prompts](https://img.shields.io/badge/Free%20Prompts-211%20Tested-10b981?style=for-the-badge)](https://promptpins.in/prompts/)
+[![Prompts](https://img.shields.io/badge/Free%20Prompts-210%20Tested-10b981?style=for-the-badge)](https://promptpins.in/prompts/)
 [![Languages](https://img.shields.io/badge/Languages-English%20%2B%20Hindi-f59e0b?style=for-the-badge)](https://promptpins.in/)
 
 A curated, open-access collection of tested **copy-and-paste AI photo editing and portrait generation prompts** with **facial identity preservation**—engineered for **Google Gemini**, **ChatGPT (GPT Image)**, **Midjourney**, and **Flux**.
@@ -13,7 +13,7 @@ A curated, open-access collection of tested **copy-and-paste AI photo editing an
 ## Latest Prompts (Auto-Synced)
 
 <!-- LATEST_PROMPTS:START -->
-Browse the newest **10** of **211** tested prompts (full catalog in [LATEST-PROMPTS.md](./LATEST-PROMPTS.md)):
+Browse the newest **10** of **210** tested prompts (full catalog in [LATEST-PROMPTS.md](./LATEST-PROMPTS.md)):
 
 | Prompt | Updated |
 | :--- | :--- |
