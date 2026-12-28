@@ -17,8 +17,8 @@ Browse the newest **10** of **211** tested prompts (full catalog in [LATEST-PROM
 
 | Prompt | Updated |
 | :--- | :--- |
-| [Peacock Feather Reveal AI Video Prompt \| Cinematic Wildlife Animation](https://promptpins.in/prompt/peacock-feather-reveal-ai-video-prompt-cinematic-wildlife-animation/) | 2026-12-27 |
 | [Mantis Shrimp Underwater Macro Action AI Video Prompt \| Stable Diffusion & Gemini](https://promptpins.in/prompt/mantis-shrimp-underwater-macro-action-ai-video-prompt-stable-diffusion-gemini/) | 2026-12-27 |
+| [Peacock Feather Reveal AI Video Prompt \| Cinematic Wildlife Animation](https://promptpins.in/prompt/peacock-feather-reveal-ai-video-prompt-cinematic-wildlife-animation/) | 2026-12-27 |
 | [Ultra-Realistic 8K HDR Portrait Prompt \| Man in Fedora and Geometric Scarf](https://promptpins.in/prompt/ultra-realistic-8k-hdr-portrait-prompt-man-in-fedora-and-geometric-scarf/) | 2026-12-27 |
 | [Ultra-Realistic Black and White Eye Macro Prompt with Girl Reflection Inside Pupil](https://promptpins.in/prompt/ultra-realistic-black-and-white-eye-macro-prompt-with-girl-reflection-inside-pupil/) | 2026-12-27 |
 | [Ultra-realistic 8K HDR DSLR Photo Prompt: Man with Glossy Black Yamaha R15 in Garden](https://promptpins.in/prompt/ultra-realistic-8k-hdr-dslr-photo-prompt-man-with-glossy-black-yamaha-r15-in-garden/) | 2026-12-26 |

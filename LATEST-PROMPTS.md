@@ -8,8 +8,8 @@ Auto-synced directory of all **211 published AI photo editing prompts**, **7 cat
 
 | # | Prompt Title | Updated |
 | :--- | :--- | :--- |
-| 1 | [Peacock Feather Reveal AI Video Prompt \| Cinematic Wildlife Animation](https://promptpins.in/prompt/peacock-feather-reveal-ai-video-prompt-cinematic-wildlife-animation/) | 2026-12-27 |
-| 2 | [Mantis Shrimp Underwater Macro Action AI Video Prompt \| Stable Diffusion & Gemini](https://promptpins.in/prompt/mantis-shrimp-underwater-macro-action-ai-video-prompt-stable-diffusion-gemini/) | 2026-12-27 |
+| 1 | [Mantis Shrimp Underwater Macro Action AI Video Prompt \| Stable Diffusion & Gemini](https://promptpins.in/prompt/mantis-shrimp-underwater-macro-action-ai-video-prompt-stable-diffusion-gemini/) | 2026-12-27 |
+| 2 | [Peacock Feather Reveal AI Video Prompt \| Cinematic Wildlife Animation](https://promptpins.in/prompt/peacock-feather-reveal-ai-video-prompt-cinematic-wildlife-animation/) | 2026-12-27 |
 | 3 | [Ultra-Realistic 8K HDR Portrait Prompt \| Man in Fedora and Geometric Scarf](https://promptpins.in/prompt/ultra-realistic-8k-hdr-portrait-prompt-man-in-fedora-and-geometric-scarf/) | 2026-12-27 |
 | 4 | [Ultra-Realistic Black and White Eye Macro Prompt with Girl Reflection Inside Pupil](https://promptpins.in/prompt/ultra-realistic-black-and-white-eye-macro-prompt-with-girl-reflection-inside-pupil/) | 2026-12-27 |
 | 5 | [Ultra-realistic 8K HDR DSLR Photo Prompt: Man with Glossy Black Yamaha R15 in Garden](https://promptpins.in/prompt/ultra-realistic-8k-hdr-dslr-photo-prompt-man-with-glossy-black-yamaha-r15-in-garden/) | 2026-12-26 |
@@ -24,10 +24,10 @@ Auto-synced directory of all **211 published AI photo editing prompts**, **7 cat
 | 14 | [Ultra-Realistic Indian Couple Portrait Prompt \| AI Photo Editing](https://promptpins.in/prompt/ultra-realistic-indian-couple-portrait-prompt-ai-photo-editing/) | 2026-12-24 |
 | 15 | [Ultra-Realistic 8K HDR Portrait Prompt: Confident Man in Green Stripe Polo at Sunset Park](https://promptpins.in/prompt/ultra-realistic-8k-hdr-portrait-prompt-confident-man-in-green-stripe-polo-at-sunset-park/) | 2026-12-24 |
 | 16 | [Romantic Couple Heart Pose Photorealistic Prompt for AI Image Generation](https://promptpins.in/prompt/romantic-couple-heart-pose-photorealistic-prompt-for-ai-image-generation/) | 2026-12-24 |
-| 17 | [Makar Sankranti Sunset Rooftop Couple Portrait with Kites, Fairy Lights & Rangoli](https://promptpins.in/prompt/makar-sankranti-sunset-rooftop-couple-portrait-with-kites-and-rangoli/) | 2026-12-24 |
-| 18 | [Makar Sankranti & Pongal Ivory Silk Kurta Veshti Courtyard AI Photo Prompt for Boys](https://promptpins.in/prompt/makar-sankranti-pongal-traditional-courtyard-ai-photo-prompt-for-boys/) | 2026-12-24 |
-| 19 | [Makar Sankranti Black & Gold Silk Saree Haldi-Kumkum AI Photo Prompt for Girls](https://promptpins.in/prompt/makar-sankranti-black-silk-saree-haldi-kumkum-ai-photo-prompt-for-girls/) | 2026-12-24 |
-| 20 | [Happy Makar Sankranti Custom Name Rooftop Kite Poster AI Photo Prompt (Template)](https://promptpins.in/prompt/makar-sankranti-custom-name-kite-festival-poster-ai-photo-prompt/) | 2026-12-24 |
+| 17 | [Happy Makar Sankranti Custom Name Rooftop Kite Poster AI Photo Prompt (Template)](https://promptpins.in/prompt/makar-sankranti-custom-name-kite-festival-poster-ai-photo-prompt/) | 2026-12-24 |
+| 18 | [Makar Sankranti Black & Gold Silk Saree Haldi-Kumkum AI Photo Prompt for Girls](https://promptpins.in/prompt/makar-sankranti-black-silk-saree-haldi-kumkum-ai-photo-prompt-for-girls/) | 2026-12-24 |
+| 19 | [Makar Sankranti & Pongal Ivory Silk Kurta Veshti Courtyard AI Photo Prompt for Boys](https://promptpins.in/prompt/makar-sankranti-pongal-traditional-courtyard-ai-photo-prompt-for-boys/) | 2026-12-24 |
+| 20 | [Makar Sankranti Sunset Rooftop Couple Portrait with Kites, Fairy Lights & Rangoli](https://promptpins.in/prompt/makar-sankranti-sunset-rooftop-couple-portrait-with-kites-and-rangoli/) | 2026-12-24 |
 | 21 | [Triple Composition Portrait Prompt: Ivory Saree Woman with White Flowers](https://promptpins.in/prompt/triple-composition-portrait-prompt-ivory-saree-woman-with-white-flowers/) | 2026-12-23 |
 | 22 | [Ultra-Realistic Indian Couple Portrait Prompt \| AI Photo Editing Guide](https://promptpins.in/prompt/ultra-realistic-indian-couple-portrait-prompt-ai-photo-editing-guide/) | 2026-12-24 |
 | 23 | [Photorealistic Double Exposure Portrait Woman Walking Water Blue Splash](https://promptpins.in/prompt/photorealistic-double-exposure-portrait-woman-walking-water-blue-splash/) | 2026-12-24 |
@@ -58,8 +58,8 @@ Auto-synced directory of all **211 published AI photo editing prompts**, **7 cat
 
 ## All Published Prompts (211 Total)
 
-1. [Peacock Feather Reveal AI Video Prompt \| Cinematic Wildlife Animation](https://promptpins.in/prompt/peacock-feather-reveal-ai-video-prompt-cinematic-wildlife-animation/) `(2026-12-27)`
-2. [Mantis Shrimp Underwater Macro Action AI Video Prompt \| Stable Diffusion & Gemini](https://promptpins.in/prompt/mantis-shrimp-underwater-macro-action-ai-video-prompt-stable-diffusion-gemini/) `(2026-12-27)`
+1. [Mantis Shrimp Underwater Macro Action AI Video Prompt \| Stable Diffusion & Gemini](https://promptpins.in/prompt/mantis-shrimp-underwater-macro-action-ai-video-prompt-stable-diffusion-gemini/) `(2026-12-27)`
+2. [Peacock Feather Reveal AI Video Prompt \| Cinematic Wildlife Animation](https://promptpins.in/prompt/peacock-feather-reveal-ai-video-prompt-cinematic-wildlife-animation/) `(2026-12-27)`
 3. [Ultra-Realistic 8K HDR Portrait Prompt \| Man in Fedora and Geometric Scarf](https://promptpins.in/prompt/ultra-realistic-8k-hdr-portrait-prompt-man-in-fedora-and-geometric-scarf/) `(2026-12-27)`
 4. [Ultra-Realistic Black and White Eye Macro Prompt with Girl Reflection Inside Pupil](https://promptpins.in/prompt/ultra-realistic-black-and-white-eye-macro-prompt-with-girl-reflection-inside-pupil/) `(2026-12-27)`
 5. [Ultra-realistic 8K HDR DSLR Photo Prompt: Man with Glossy Black Yamaha R15 in Garden](https://promptpins.in/prompt/ultra-realistic-8k-hdr-dslr-photo-prompt-man-with-glossy-black-yamaha-r15-in-garden/) `(2026-12-26)`
@@ -74,10 +74,10 @@ Auto-synced directory of all **211 published AI photo editing prompts**, **7 cat
 14. [Ultra-Realistic Indian Couple Portrait Prompt \| AI Photo Editing](https://promptpins.in/prompt/ultra-realistic-indian-couple-portrait-prompt-ai-photo-editing/) `(2026-12-24)`
 15. [Ultra-Realistic 8K HDR Portrait Prompt: Confident Man in Green Stripe Polo at Sunset Park](https://promptpins.in/prompt/ultra-realistic-8k-hdr-portrait-prompt-confident-man-in-green-stripe-polo-at-sunset-park/) `(2026-12-24)`
 16. [Romantic Couple Heart Pose Photorealistic Prompt for AI Image Generation](https://promptpins.in/prompt/romantic-couple-heart-pose-photorealistic-prompt-for-ai-image-generation/) `(2026-12-24)`
-17. [Makar Sankranti Sunset Rooftop Couple Portrait with Kites, Fairy Lights & Rangoli](https://promptpins.in/prompt/makar-sankranti-sunset-rooftop-couple-portrait-with-kites-and-rangoli/) `(2026-12-24)`
-18. [Makar Sankranti & Pongal Ivory Silk Kurta Veshti Courtyard AI Photo Prompt for Boys](https://promptpins.in/prompt/makar-sankranti-pongal-traditional-courtyard-ai-photo-prompt-for-boys/) `(2026-12-24)`
-19. [Makar Sankranti Black & Gold Silk Saree Haldi-Kumkum AI Photo Prompt for Girls](https://promptpins.in/prompt/makar-sankranti-black-silk-saree-haldi-kumkum-ai-photo-prompt-for-girls/) `(2026-12-24)`
-20. [Happy Makar Sankranti Custom Name Rooftop Kite Poster AI Photo Prompt (Template)](https://promptpins.in/prompt/makar-sankranti-custom-name-kite-festival-poster-ai-photo-prompt/) `(2026-12-24)`
+17. [Happy Makar Sankranti Custom Name Rooftop Kite Poster AI Photo Prompt (Template)](https://promptpins.in/prompt/makar-sankranti-custom-name-kite-festival-poster-ai-photo-prompt/) `(2026-12-24)`
+18. [Makar Sankranti Black & Gold Silk Saree Haldi-Kumkum AI Photo Prompt for Girls](https://promptpins.in/prompt/makar-sankranti-black-silk-saree-haldi-kumkum-ai-photo-prompt-for-girls/) `(2026-12-24)`
+19. [Makar Sankranti & Pongal Ivory Silk Kurta Veshti Courtyard AI Photo Prompt for Boys](https://promptpins.in/prompt/makar-sankranti-pongal-traditional-courtyard-ai-photo-prompt-for-boys/) `(2026-12-24)`
+20. [Makar Sankranti Sunset Rooftop Couple Portrait with Kites, Fairy Lights & Rangoli](https://promptpins.in/prompt/makar-sankranti-sunset-rooftop-couple-portrait-with-kites-and-rangoli/) `(2026-12-24)`
 21. [Triple Composition Portrait Prompt: Ivory Saree Woman with White Flowers](https://promptpins.in/prompt/triple-composition-portrait-prompt-ivory-saree-woman-with-white-flowers/) `(2026-12-23)`
 22. [Ultra-Realistic Indian Couple Portrait Prompt \| AI Photo Editing Guide](https://promptpins.in/prompt/ultra-realistic-indian-couple-portrait-prompt-ai-photo-editing-guide/) `(2026-12-24)`
 23. [Photorealistic Double Exposure Portrait Woman Walking Water Blue Splash](https://promptpins.in/prompt/photorealistic-double-exposure-portrait-woman-walking-water-blue-splash/) `(2026-12-24)`
@@ -91,8 +91,8 @@ Auto-synced directory of all **211 published AI photo editing prompts**, **7 cat
 31. [Ultra-Realistic Romantic Motorcycle Poster AI Prompt \| Face Preservation](https://promptpins.in/prompt/ultra-realistic-romantic-motorcycle-poster-ai-prompt-face-preservation/) `(2026-12-24)`
 32. [Photorealistic Indian Woman Double Exposure Portrait Prompt for AI Art](https://promptpins.in/prompt/photorealistic-indian-woman-double-exposure-portrait-prompt-for-ai-art/) `(2026-12-23)`
 33. [Ultra-Low Angle Sneaker Wormeye Shot Beautiful Woman Saree Pink Blouse Blue Sky Santorini](https://promptpins.in/prompt/ultra-low-angle-sneaker-wormeye-shot-beautiful-woman-saree-pink-blouse-blue-sky-santorini/) `(2026-12-22)`
-34. [AI Photo Editing Prompt: Heavy-Impasto Portrait with Gold Leaf and Floral Artistry](https://promptpins.in/prompt/ai-photo-editing-prompt-heavy-impasto-portrait-with-gold-leaf-and-floral-artistry/) `(2026-12-22)`
-35. [Ultra-Realistic Winter Fashion Photoshoot AI Prompt with Face Preservation](https://promptpins.in/prompt/ultra-realistic-winter-fashion-photoshoot-ai-prompt-with-face-preservation/) `(2026-12-24)`
+34. [Ultra-Realistic Winter Fashion Photoshoot AI Prompt with Face Preservation](https://promptpins.in/prompt/ultra-realistic-winter-fashion-photoshoot-ai-prompt-with-face-preservation/) `(2026-12-24)`
+35. [AI Photo Editing Prompt: Heavy-Impasto Portrait with Gold Leaf and Floral Artistry](https://promptpins.in/prompt/ai-photo-editing-prompt-heavy-impasto-portrait-with-gold-leaf-and-floral-artistry/) `(2026-12-22)`
 36. [Photorealistic Golden Hour Coastal Fine-Art Photography Prompt - Indian Woman Beach Portrait](https://promptpins.in/prompt/photorealistic-golden-hour-coastal-fine-art-photography-prompt-indian-woman-beach-portrait/) `(2026-12-22)`
 37. [Ultra-Realistic Bengali Couple Portrait Prompt for AI Image Generation](https://promptpins.in/prompt/ultra-realistic-bengali-couple-portrait-prompt-for-ai-image-generation/) `(2026-12-24)`
 38. [Premium New Year Portrait Prompt: Man in Mustard Field Golden Sunrise 2027](https://promptpins.in/prompt/premium-new-year-portrait-prompt-man-in-mustard-field-golden-sunrise-2027/) `(2026-12-24)`
@@ -105,18 +105,18 @@ Auto-synced directory of all **211 published AI photo editing prompts**, **7 cat
 45. [Ultra-Photorealistic Mountain Portrait Prompt with Blue Sweater and Alpine Landscape](https://promptpins.in/prompt/ultra-photorealistic-mountain-portrait-prompt-with-blue-sweater-and-alpine-landscape/) `(2026-12-21)`
 46. [Realistic Indian Couple Beach Photo Collage AI Prompt \| Instagram Style Editing](https://promptpins.in/prompt/realistic-indian-couple-beach-photo-collage-ai-prompt-instagram-style-editing/) `(2026-12-23)`
 47. [Ultra-Realistic 8K HDR BMW Driver Portrait in Black Shalwar Kameez \| AI Photo Editing Prompt](https://promptpins.in/prompt/ultra-realistic-8k-hdr-bmw-driver-portrait-in-black-shalwar-kameez-ai-photo-editing-prompt/) `(2026-12-22)`
-48. [Premium Cinematic DSLR Prompt: Woman with Black Scooter 2027 New Year Greeting](https://promptpins.in/prompt/premium-cinematic-dslr-prompt-woman-with-black-scooter-2027-new-year-greeting/) `(2026-12-22)`
-49. [Ultra-Realistic South Asian Couple DSLR Prompt \| AI Photo Editing](https://promptpins.in/prompt/ultra-realistic-south-asian-couple-dslr-prompt-ai-photo-editing/) `(2026-12-22)`
+48. [Ultra-Realistic South Asian Couple DSLR Prompt \| AI Photo Editing](https://promptpins.in/prompt/ultra-realistic-south-asian-couple-dslr-prompt-ai-photo-editing/) `(2026-12-22)`
+49. [Premium Cinematic DSLR Prompt: Woman with Black Scooter 2027 New Year Greeting](https://promptpins.in/prompt/premium-cinematic-dslr-prompt-woman-with-black-scooter-2027-new-year-greeting/) `(2026-12-22)`
 50. [Ultra-Realistic Travel Photo Prompt: Girl in Maroon Anarkali on Shikara Boat at Nainital Lake](https://promptpins.in/prompt/ultra-realistic-travel-photo-prompt-girl-in-maroon-anarkali-on-shikara-boat-at-nainital-lake/) `(2026-12-24)`
-51. [AI Photo Editing Prompt: Young Man with DSLR in Garden Portrait](https://promptpins.in/prompt/ai-photo-editing-prompt-young-man-with-dslr-in-garden-portrait/) `(2026-12-23)`
-52. [Ultra-Realistic 8K Masjid-e-Nabawi Portrait Prompt for ChatGPT Gemini](https://promptpins.in/prompt/ultra-realistic-8k-masjid-e-nabawi-portrait-prompt-for-chatgpt-gemini/) `(2026-12-23)`
+51. [Ultra-Realistic 8K Masjid-e-Nabawi Portrait Prompt for ChatGPT Gemini](https://promptpins.in/prompt/ultra-realistic-8k-masjid-e-nabawi-portrait-prompt-for-chatgpt-gemini/) `(2026-12-23)`
+52. [AI Photo Editing Prompt: Young Man with DSLR in Garden Portrait](https://promptpins.in/prompt/ai-photo-editing-prompt-young-man-with-dslr-in-garden-portrait/) `(2026-12-23)`
 53. [Photorealistic Indian Artist Painting Mural on Mirror Rooftop at Dusk](https://promptpins.in/prompt/photorealistic-indian-artist-painting-mural-on-mirror-rooftop-at-dusk/) `(2026-12-22)`
 54. [Elegant South Asian Woman in Sari Black and White Portrait AI Photo Editing Prompt](https://promptpins.in/prompt/elegant-south-asian-woman-in-sari-black-and-white-portrait-ai-photo-editing-prompt/) `(2026-12-22)`
 55. [Handsome Man Royal Living Room Prompt for AI Image Generation](https://promptpins.in/prompt/handsome-man-royal-living-room-prompt-for-ai-image-generation/) `(2026-12-22)`
 56. [Ultra-Realistic 8K Portrait Prompt: Man in Beige Jacket Standing Forest](https://promptpins.in/prompt/ultra-realistic-8k-portrait-prompt-man-in-beige-jacket-standing-forest/) `(2026-12-22)`
 57. [Peshawari Chappals Man Wooden Charpai AI Photo Editing Prompt for ChatGPT Gemini](https://promptpins.in/prompt/peshawari-chappals-man-wooden-charpai-ai-photo-editing-prompt-for-chatgpt-gemini/) `(2026-12-21)`
-58. [Ultra-Realistic South Asian Man Mehroon Shalwar Qamees Portrait Prompt for AI](https://promptpins.in/prompt/ultra-realistic-south-asian-man-mehroon-shalwar-qamees-portrait-prompt-for-ai/) `(2026-12-22)`
-59. [AI Photo Editing Prompt: Aged Parchment with Number 2026 and Burning Flames](https://promptpins.in/prompt/ai-photo-editing-prompt-aged-parchment-with-number-2026-and-burning-flames/) `(2026-12-22)`
+58. [AI Photo Editing Prompt: Aged Parchment with Number 2026 and Burning Flames](https://promptpins.in/prompt/ai-photo-editing-prompt-aged-parchment-with-number-2026-and-burning-flames/) `(2026-12-22)`
+59. [Ultra-Realistic South Asian Man Mehroon Shalwar Qamees Portrait Prompt for AI](https://promptpins.in/prompt/ultra-realistic-south-asian-man-mehroon-shalwar-qamees-portrait-prompt-for-ai/) `(2026-12-22)`
 60. [Ultra-Realistic Travel Photo Prompt: Girl at India Gate with Face Preservation](https://promptpins.in/prompt/ultra-realistic-travel-photo-prompt-girl-at-india-gate-with-face-preservation/) `(2026-12-23)`
 61. [RDB Ultra-realistic Couple Portrait Prompt 22K UHD Romantic Pose Reference](https://promptpins.in/prompt/rdb-ultra-realistic-couple-portrait-prompt-22k-uhd-romantic-pose-reference/) `(2026-12-21)`
 62. [Ultra-Realistic 8K Portrait Prompt: Man on Lake Bench with Guitar \| PromptPins](https://promptpins.in/prompt/ultra-realistic-8k-portrait-prompt-man-on-lake-bench-with-guitar-promptpins/) `(2026-12-21)`
@@ -145,29 +145,29 @@ Auto-synced directory of all **211 published AI photo editing prompts**, **7 cat
 85. [Ultra-Realistic Cinematic Fashion Prompt for Boys \| High-End AI Image Generation](https://promptpins.in/prompt/ultra-realistic-cinematic-fashion-prompt-for-boys-high-end-ai-image-generation/) `(2026-12-23)`
 86. [Ultra-Realistic Fashion Portrait Prompt for Stylish Young Boy in Streetwear](https://promptpins.in/prompt/ultra-realistic-fashion-portrait-prompt-for-stylish-young-boy-in-streetwear/) `(2026-12-23)`
 87. [Ultra-Realistic 8K Fashion Portrait Prompt \| Man Rooftop Sunset with Persian Cat](https://promptpins.in/prompt/ultra-realistic-8k-fashion-portrait-prompt-man-rooftop-sunset-with-persian-cat/) `(2026-12-23)`
-88. [Swamiye Saranam Ayyappa Personalized Name DP & Temple Poster AI Prompt (Template)](https://promptpins.in/prompt/swamiye-saranam-ayyappa-personalized-name-dp-poster-ai-prompt/) `(2026-12-24)`
+88. [Ayyappa Swamy Deeksha Temple Steps AI Photo Prompt for Boys (Mala & Black Mundu)](https://promptpins.in/prompt/ayyappa-swamy-deeksha-temple-steps-ai-photo-prompt/) `(2026-12-21)`
 89. [Sabarimala Pilgrim Irumudi & Lord Ayyappa Swamy Blessing AI Photo Prompt](https://promptpins.in/prompt/sabarimala-pilgrim-irumudi-lord-ayyappa-swamy-blessing-ai-photo-prompt/) `(2026-12-24)`
-90. [Ayyappa Swamy Deeksha Temple Steps AI Photo Prompt for Boys (Mala & Black Mundu)](https://promptpins.in/prompt/ayyappa-swamy-deeksha-temple-steps-ai-photo-prompt/) `(2026-12-21)`
+90. [Swamiye Saranam Ayyappa Personalized Name DP & Temple Poster AI Prompt (Template)](https://promptpins.in/prompt/swamiye-saranam-ayyappa-personalized-name-dp-poster-ai-prompt/) `(2026-12-24)`
 91. [Ultra-Realistic Luxury Couple Portrait Prompt for AI Image Generation](https://promptpins.in/prompt/ultra-realistic-luxury-couple-portrait-prompt-for-ai-image-generation/) `(2026-12-21)`
 92. [Ultra-Realistic 8K Portrait Prompt: Sage Green Polo Shirt Man Garden Night](https://promptpins.in/prompt/ultra-realistic-8k-portrait-prompt-sage-green-polo-shirt-man-garden-night/) `(2026-12-23)`
 93. [Ultra-Realistic 8K Fashion Portrait Prompt \| Pinstripe Suit Man](https://promptpins.in/prompt/ultra-realistic-8k-fashion-portrait-prompt-pinstripe-suit-man/) `(2026-12-23)`
-94. [Makar Sankranti Couple Kite Flying Rooftop AI Photo Prompt (Traditional Ethnic Wear)](https://promptpins.in/prompt/makar-sankranti-couple-kite-flying-rooftop-ai-photo-prompt/) `(2026-12-21)`
+94. [Makar Sankranti Kite Flying Rooftop AI Photo Prompt for Boys (Kurta & Sunglasses)](https://promptpins.in/prompt/makar-sankranti-kite-flying-rooftop-ai-photo-prompt-for-boys/) `(2026-12-23)`
 95. [Makar Sankranti Traditional Silk Saree Rooftop AI Photo Prompt for Girls](https://promptpins.in/prompt/makar-sankranti-traditional-silk-saree-rooftop-ai-photo-prompt-for-girls/) `(2026-12-22)`
-96. [Makar Sankranti Kite Flying Rooftop AI Photo Prompt for Boys (Kurta & Sunglasses)](https://promptpins.in/prompt/makar-sankranti-kite-flying-rooftop-ai-photo-prompt-for-boys/) `(2026-12-23)`
-97. [Happy New Year 2027 AI Photo Prompt for Boys & Girls with Name (Fireworks & Balloons)](https://promptpins.in/prompt/happy-new-year-2027-ai-photo-prompt-for-boys-girls-with-name/) `(2026-12-24)`
-98. [Santa Claus Aesthetic Winter Photoshoot AI Photo Prompt for Boys & Girls](https://promptpins.in/prompt/santa-claus-aesthetic-winter-photoshoot-ai-photo-prompt/) `(2026-12-22)`
+96. [Makar Sankranti Couple Kite Flying Rooftop AI Photo Prompt (Traditional Ethnic Wear)](https://promptpins.in/prompt/makar-sankranti-couple-kite-flying-rooftop-ai-photo-prompt/) `(2026-12-21)`
+97. [Santa Claus Aesthetic Winter Photoshoot AI Photo Prompt for Boys & Girls](https://promptpins.in/prompt/santa-claus-aesthetic-winter-photoshoot-ai-photo-prompt/) `(2026-12-22)`
+98. [Happy New Year 2027 AI Photo Prompt for Boys & Girls with Name (Fireworks & Balloons)](https://promptpins.in/prompt/happy-new-year-2027-ai-photo-prompt-for-boys-girls-with-name/) `(2026-12-24)`
 99. [Young Indian Couple Tilted Selfie Prompt \| Red Outfit Pink Shirt AI Photo Editing](https://promptpins.in/prompt/young-indian-couple-tilted-selfie-prompt-red-outfit-pink-shirt-ai-photo-editing/) `(2026-12-23)`
 100. [AI Photo Editing Prompt: Giant Stone Portrait on Mountain Peak with Man Reference](https://promptpins.in/prompt/ai-photo-editing-prompt-giant-stone-portrait-on-mountain-peak-with-man-reference/) `(2026-12-24)`
 101. [Ultra-Realistic 8K Fashion Portrait Man Mountain Landscape Prompt](https://promptpins.in/prompt/ultra-realistic-8k-fashion-portrait-man-mountain-landscape-prompt/) `(2026-12-23)`
 102. [AI Photo Editing Prompt: Friends at Roadside Dhaba in Winter Fog with New Year 2027 Truck Art](https://promptpins.in/prompt/ai-photo-editing-prompt-friends-at-roadside-dhaba-in-winter-fog-with-new-year-2027-truck-art/) `(2026-12-24)`
 103. [AI Photo Editing Prompt: Friends Party with LED Wall Progress Bar 2027](https://promptpins.in/prompt/ai-photo-editing-prompt-friends-party-with-led-wall-progress-bar-2027/) `(2026-12-22)`
 104. [New Year Couple Photo Outside Café Window Finger Writing Prompt 2027](https://promptpins.in/prompt/new-year-couple-photo-outside-caf-window-finger-writing-prompt-2027/) `(2026-12-22)`
-105. [Golden Hour Couple Portrait on Sandstone Haveli Terrace AI Photo Editing Prompt](https://promptpins.in/prompt/golden-hour-couple-portrait-on-sandstone-haveli-terrace-ai-photo-editing-prompt/) `(2026-12-21)`
-106. [AI Photo Editing Prompt: Couple Double Exposure New Year 2027 Portrait](https://promptpins.in/prompt/ai-photo-editing-prompt-couple-double-exposure-new-year-2027-portrait/) `(2026-12-22)`
+105. [AI Photo Editing Prompt: Couple Double Exposure New Year 2027 Portrait](https://promptpins.in/prompt/ai-photo-editing-prompt-couple-double-exposure-new-year-2027-portrait/) `(2026-12-22)`
+106. [Golden Hour Couple Portrait on Sandstone Haveli Terrace AI Photo Editing Prompt](https://promptpins.in/prompt/golden-hour-couple-portrait-on-sandstone-haveli-terrace-ai-photo-editing-prompt/) `(2026-12-21)`
 107. [AI Photo Editing Prompt: Couple New Year 2027 with Sparklers and Light Trails](https://promptpins.in/prompt/ai-photo-editing-prompt-couple-new-year-2027-with-sparklers-and-light-trails/) `(2026-12-22)`
 108. [Night Old City Lane Warm Bulbs Charcoal Coat Happy New Year 2027 AI Photo Editing Prompt](https://promptpins.in/prompt/night-old-city-lane-warm-bulbs-charcoal-coat-happy-new-year-2027-ai-photo-editing-prompt/) `(2026-12-22)`
-109. [Morning Hill Chai Kulhad New Year Celebration AI Photo Prompt](https://promptpins.in/prompt/morning-hill-chai-kulhad-new-year-celebration-ai-photo-prompt/) `(2026-12-22)`
-110. [New Year Mirror Selfie Prompt Hotel Lift Flash Photography 2027](https://promptpins.in/prompt/new-year-mirror-selfie-prompt-hotel-lift-flash-photography-2027/) `(2026-12-22)`
+109. [New Year Mirror Selfie Prompt Hotel Lift Flash Photography 2027](https://promptpins.in/prompt/new-year-mirror-selfie-prompt-hotel-lift-flash-photography-2027/) `(2026-12-22)`
+110. [Morning Hill Chai Kulhad New Year Celebration AI Photo Prompt](https://promptpins.in/prompt/morning-hill-chai-kulhad-new-year-celebration-ai-photo-prompt/) `(2026-12-22)`
 111. [Snowy Christmas Tree Farm Couple Portrait in Flannel Jackets](https://promptpins.in/prompt/snowy-christmas-tree-farm-couple-portrait-in-flannel-jackets/) `(2026-12-24)`
 112. [Snowy Cabin Couple Romantic Photo Prompt \| AI Image Generation](https://promptpins.in/prompt/snowy-cabin-couple-romantic-photo-prompt-ai-image-generation/) `(2026-12-24)`
 113. [Red Santa Hats Couple Festive Selfie AI Prompt \| Snow Background Soft Lighting](https://promptpins.in/prompt/red-santa-hats-couple-festive-selfie-ai-prompt-snow-background-soft-lighting/) `(2026-12-22)`
@@ -199,8 +199,8 @@ Auto-synced directory of all **211 published AI photo editing prompts**, **7 cat
 139. [South Asian Man in Traditional Shalwar Kameez AI Photo Editing Prompt](https://promptpins.in/prompt/south-asian-man-in-traditional-shalwar-kameez-ai-photo-editing-prompt/) `(2026-12-22)`
 140. [Arrow Wala Video Yellow Shirt Mud Slide AI Video Generation Prompt](https://promptpins.in/prompt/arrow-wala-video-yellow-shirt-mud-slide-ai-video-generation-prompt/) `(2026-12-22)`
 141. [Beautiful Indian Woman in Orange Lehenga Saree AI Photo Editing Prompt \| PromptPins](https://promptpins.in/prompt/beautiful-indian-woman-in-orange-lehenga-saree-ai-photo-editing-prompt-promptpins/) `(2026-12-23)`
-142. [Ultra-Realistic Couple Cafe Photo AI Prompt \| Handheld Smartphone Shot](https://promptpins.in/prompt/ultra-realistic-couple-cafe-photo-ai-prompt-handheld-smartphone-shot/) `(2026-12-23)`
-143. [Epic Hanuman Protection Prompt: Young Man with Mythic Deity in Cinematic 8K](https://promptpins.in/prompt/epic-hanuman-protection-prompt-young-man-with-mythic-deity-in-cinematic-8k/) `(2026-12-24)`
+142. [Epic Hanuman Protection Prompt: Young Man with Mythic Deity in Cinematic 8K](https://promptpins.in/prompt/epic-hanuman-protection-prompt-young-man-with-mythic-deity-in-cinematic-8k/) `(2026-12-24)`
+143. [Ultra-Realistic Couple Cafe Photo AI Prompt \| Handheld Smartphone Shot](https://promptpins.in/prompt/ultra-realistic-couple-cafe-photo-ai-prompt-handheld-smartphone-shot/) `(2026-12-23)`
 144. [Ultra-Realistic Indian Couple Portrait Prompt \| AI Photo Editing at PromptPins](https://promptpins.in/prompt/ultra-realistic-indian-couple-portrait-prompt-ai-photo-editing-at-promptpins/) `(2026-12-23)`
 145. [Stylish Indian Couple Mirror Selfie AI Photo Editing Prompt \| PromptPins](https://promptpins.in/prompt/stylish-indian-couple-mirror-selfie-ai-photo-editing-prompt-promptpins/) `(2026-12-23)`
 146. [Ultra-Realistic Indian Woman 9:16 Collage Prompt \| Bright Daylight Outdoor Editing](https://promptpins.in/prompt/ultra-realistic-indian-woman-9-16-collage-prompt-bright-daylight-outdoor-editing/) `(2026-12-23)`
@@ -216,20 +216,20 @@ Auto-synced directory of all **211 published AI photo editing prompts**, **7 cat
 156. [Romantic Couple AI Photo Editing Prompt for Candid Moments and Golden Hour Shots](https://promptpins.in/prompt/romantic-couple-ai-photo-editing-prompt-for-candid-moments-and-golden-hour-shots/) `(2026-12-23)`
 157. [Anime Soccer Selfie Prompt: Young Woman with Sweat and Grass on Field](https://promptpins.in/prompt/anime-soccer-selfie-prompt-young-woman-with-sweat-and-grass-on-field/) `(2026-12-22)`
 158. [Anime Rooftop Selfie Prompt \| Beautiful Girl Golden Hour Portrait](https://promptpins.in/prompt/anime-rooftop-selfie-prompt-beautiful-girl-golden-hour-portrait/) `(2026-12-22)`
-159. [Anime Girl Beach Portrait Prompt \| Oversized Glasses Tropical Reflection](https://promptpins.in/prompt/anime-girl-beach-portrait-prompt-oversized-glasses-tropical-reflection/) `(2026-12-21)`
-160. [Anime Character Sheet Prompt: Young Woman with Blonde Hair Glasses Casual Outfit](https://promptpins.in/prompt/anime-character-sheet-prompt-young-woman-with-blonde-hair-glasses-casual-outfit/) `(2026-12-22)`
+159. [Anime Character Sheet Prompt: Young Woman with Blonde Hair Glasses Casual Outfit](https://promptpins.in/prompt/anime-character-sheet-prompt-young-woman-with-blonde-hair-glasses-casual-outfit/) `(2026-12-22)`
+160. [Anime Girl Beach Portrait Prompt \| Oversized Glasses Tropical Reflection](https://promptpins.in/prompt/anime-girl-beach-portrait-prompt-oversized-glasses-tropical-reflection/) `(2026-12-21)`
 161. [Manga Illustration Beautiful Woman Deep Green Turtleneck Coat Prompt](https://promptpins.in/prompt/manga-illustration-beautiful-woman-deep-green-turtleneck-coat-prompt/) `(2026-12-22)`
-162. [Anime School Girl Hugging Mascot Cute AI Image Generation Prompt](https://promptpins.in/prompt/anime-school-girl-hugging-mascot-cute-ai-image-generation-prompt/) `(2026-12-22)`
-163. [Chizuru Mizuhara Anime Prompt Beautiful Girl Seaside Boardwalk Soft Daylight](https://promptpins.in/prompt/chizuru-mizuhara-anime-prompt-beautiful-girl-seaside-boardwalk-soft-daylight/) `(2026-12-22)`
+162. [Chizuru Mizuhara Anime Prompt Beautiful Girl Seaside Boardwalk Soft Daylight](https://promptpins.in/prompt/chizuru-mizuhara-anime-prompt-beautiful-girl-seaside-boardwalk-soft-daylight/) `(2026-12-22)`
+163. [Anime School Girl Hugging Mascot Cute AI Image Generation Prompt](https://promptpins.in/prompt/anime-school-girl-hugging-mascot-cute-ai-image-generation-prompt/) `(2026-12-22)`
 164. [Slam Dunk Anime Prompt: Hanamichi Sakuragi Low Angle Shot Against Blue Sky](https://promptpins.in/prompt/slam-dunk-anime-prompt-hanamichi-sakuragi-low-angle-shot-against-blue-sky/) `(2026-12-22)`
-165. [Racing-Inspired Anime Woman Prompt \| Checkered Jacket Pearl Accessories](https://promptpins.in/prompt/racing-inspired-anime-woman-prompt-checkered-jacket-pearl-accessories/) `(2026-12-22)`
-166. [Aori Kido Athena Golden Sceptre AI Art Prompt \| Hajime Sorayama Style](https://promptpins.in/prompt/aori-kido-athena-golden-sceptre-ai-art-prompt-hajime-sorayama-style/) `(2026-12-22)`
+165. [Aori Kido Athena Golden Sceptre AI Art Prompt \| Hajime Sorayama Style](https://promptpins.in/prompt/aori-kido-athena-golden-sceptre-ai-art-prompt-hajime-sorayama-style/) `(2026-12-22)`
+166. [Racing-Inspired Anime Woman Prompt \| Checkered Jacket Pearl Accessories](https://promptpins.in/prompt/racing-inspired-anime-woman-prompt-checkered-jacket-pearl-accessories/) `(2026-12-22)`
 167. [Vibrant Anime Basketball Player Prompt \| AI Photo Editing Prompt for Dynamic Sports Illustration](https://promptpins.in/prompt/vibrant-anime-basketball-player-prompt-ai-photo-editing-prompt-for-dynamic-sports-illustration/) `(2026-12-22)`
-168. [Vintage 1960s Japanese Pulp Superheroines AI Prompt \| Retro Comic Cover Art](https://promptpins.in/prompt/vintage-1960s-japanese-pulp-superheroines-ai-prompt-retro-comic-cover-art/) `(2026-12-22)`
-169. [Vibrant Anime Idol Singer Concert Prompt \| AI Photo Editing Prompt](https://promptpins.in/prompt/vibrant-anime-idol-singer-concert-prompt-ai-photo-editing-prompt/) `(2026-12-23)`
+168. [Vibrant Anime Idol Singer Concert Prompt \| AI Photo Editing Prompt](https://promptpins.in/prompt/vibrant-anime-idol-singer-concert-prompt-ai-photo-editing-prompt/) `(2026-12-23)`
+169. [Vintage 1960s Japanese Pulp Superheroines AI Prompt \| Retro Comic Cover Art](https://promptpins.in/prompt/vintage-1960s-japanese-pulp-superheroines-ai-prompt-retro-comic-cover-art/) `(2026-12-22)`
 170. [Anime Bride Prompt: Short Wavy Honey-Blonde Bride with Veil and Bouquet](https://promptpins.in/prompt/anime-bride-prompt-short-wavy-honey-blonde-bride-with-veil-and-bouquet/) `(2026-12-23)`
-171. [Anime Woman with Voluminous Black Hair Golden Amber Eyes AI Photo Editing Prompt](https://promptpins.in/prompt/anime-woman-with-voluminous-black-hair-golden-amber-eyes-ai-photo-editing-prompt/) `(2026-12-23)`
-172. [Anime Coffee Shop Character Prompt \| Webtoon Style Art Generation](https://promptpins.in/prompt/anime-coffee-shop-character-prompt-webtoon-style-art-generation/) `(2026-12-23)`
+171. [Anime Coffee Shop Character Prompt \| Webtoon Style Art Generation](https://promptpins.in/prompt/anime-coffee-shop-character-prompt-webtoon-style-art-generation/) `(2026-12-23)`
+172. [Anime Woman with Voluminous Black Hair Golden Amber Eyes AI Photo Editing Prompt](https://promptpins.in/prompt/anime-woman-with-voluminous-black-hair-golden-amber-eyes-ai-photo-editing-prompt/) `(2026-12-23)`
 173. [Anime Girl Window Scene Prompt \| Cozy Golden Hour Illustration](https://promptpins.in/prompt/anime-girl-window-scene-prompt-cozy-golden-hour-illustration/) `(2026-12-23)`
 174. [Anime Girl Silver Hair Violet Eyes School Uniform Cherry Blossom Prompt](https://promptpins.in/prompt/anime-girl-silver-hair-violet-eyes-school-uniform-cherry-blossom-prompt/) `(2026-12-23)`
 175. [Photorealistic Double Portrait in Dark Studio with Red Rim Light](https://promptpins.in/prompt/photorealistic-double-portrait-in-dark-studio-with-red-rim-light/) `(2026-12-23)`
@@ -254,8 +254,8 @@ Auto-synced directory of all **211 published AI photo editing prompts**, **7 cat
 194. [Ultra-Realistic 8K Romantic Couple Portrait in Golden Hour Sunset](https://promptpins.in/prompt/ultra-realistic-8k-romantic-couple-portrait-in-golden-hour-sunset/) `(2026-12-23)`
 195. [Romantic Indian Couple Pre-Wedding Prompt \| AI Photo Editing Prompt](https://promptpins.in/prompt/romantic-indian-couple-pre-wedding-prompt-ai-photo-editing-prompt/) `(2026-12-23)`
 196. [Ultra-Realistic South Asian Woman Rooftop Portrait at Blue Hour - AI Photo Editing Prompt](https://promptpins.in/prompt/ultra-realistic-south-asian-woman-rooftop-portrait-at-blue-hour-ai-photo-editing-prompt/) `(2026-12-23)`
-197. [Diwali Portrait Prompt: Young Man in Blue Kurta Holding Glowing Diyas on Rangoli](https://promptpins.in/prompt/diwali-portrait-prompt-young-man-in-blue-kurta-holding-glowing-diyas-on-rangoli/) `(2026-12-21)`
-198. [Diwali Candle Arrangement Indian Woman Prompt \| Ultra Realistic AI Art](https://promptpins.in/prompt/diwali-candle-arrangement-indian-woman-prompt-ultra-realistic-ai-art/) `(2026-12-23)`
+197. [Diwali Candle Arrangement Indian Woman Prompt \| Ultra Realistic AI Art](https://promptpins.in/prompt/diwali-candle-arrangement-indian-woman-prompt-ultra-realistic-ai-art/) `(2026-12-23)`
+198. [Diwali Portrait Prompt: Young Man in Blue Kurta Holding Glowing Diyas on Rangoli](https://promptpins.in/prompt/diwali-portrait-prompt-young-man-in-blue-kurta-holding-glowing-diyas-on-rangoli/) `(2026-12-21)`
 199. [Handsome Man Diwali Rooftop Lantern Prompt \| AI Photo Editing Prompt](https://promptpins.in/prompt/handsome-man-diwali-rooftop-lantern-prompt-ai-photo-editing-prompt/) `(2026-12-23)`
 200. [1980s Realistic Portrait AI Prompt - Authentic 80s Hair and Outfit Transformation](https://promptpins.in/prompt/1980s-realistic-portrait-ai-prompt-authentic-80s-hair-and-outfit-transformation/) `(2026-12-23)`
 201. [Saree Poses AI Prompt \| Magenta Chiffon Saree Portrait Photography](https://promptpins.in/prompt/saree-poses-ai-prompt-magenta-chiffon-saree-portrait-photography/) `(2026-12-23)`
