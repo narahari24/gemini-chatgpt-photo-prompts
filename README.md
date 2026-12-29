@@ -1,7 +1,7 @@
 # Gemini & ChatGPT Photo Editing Prompts (2026–2027)
 
 [![PromptPins](https://img.shields.io/badge/Live%20Gallery-PromptPins.in-4f46e5?style=for-the-badge)](https://promptpins.in/)
-[![Prompts](https://img.shields.io/badge/Free%20Prompts-223%20Tested-10b981?style=for-the-badge)](https://promptpins.in/prompts/)
+[![Prompts](https://img.shields.io/badge/Free%20Prompts-231%20Tested-10b981?style=for-the-badge)](https://promptpins.in/prompts/)
 [![Languages](https://img.shields.io/badge/Languages-English%20%2B%20Hindi-f59e0b?style=for-the-badge)](https://promptpins.in/)
 
 A curated, open-access collection of tested **copy-and-paste AI photo editing and portrait generation prompts** with **facial identity preservation**—engineered for **Google Gemini**, **ChatGPT (GPT Image)**, **Midjourney**, and **Flux**.
@@ -13,20 +13,20 @@ A curated, open-access collection of tested **copy-and-paste AI photo editing an
 ## Latest Prompts (Auto-Synced)
 
 <!-- LATEST_PROMPTS:START -->
-Browse the newest **10** of **223** tested prompts (full catalog in [LATEST-PROMPTS.md](./LATEST-PROMPTS.md)):
+Browse the newest **10** of **231** tested prompts (full catalog in [LATEST-PROMPTS.md](./LATEST-PROMPTS.md)):
 
 | Prompt | Updated |
 | :--- | :--- |
+| [New Year Transformation Poster AI Prompt 2026 to 2027 Goodbyes Hello Bolder Moves](https://promptpins.in/prompt/new-year-transformation-poster-ai-prompt-2026-to-2027-goodbyes-hello-bolder-moves/) | 2026-12-28 |
+| [Ultra-Realistic South Indian Wedding Night Photography Prompt for AI](https://promptpins.in/prompt/ultra-realistic-south-indian-wedding-night-photography-prompt-for-ai/) | 2026-12-28 |
+| [Ultra-Realistic South Indian Wedding Portrait Prompt \| AI Photo Editing](https://promptpins.in/prompt/ultra-realistic-south-indian-wedding-portrait-prompt-ai-photo-editing/) | 2026-12-28 |
+| [Ultra-Realistic South Indian Wedding Photography Prompt for AI Image Generation](https://promptpins.in/prompt/ultra-realistic-south-indian-wedding-photography-prompt-for-ai-image-generation/) | 2026-12-28 |
+| [Ultra-Realistic Indian Wedding Photography Prompt for Couple Portrait](https://promptpins.in/prompt/ultra-realistic-indian-wedding-photography-prompt-for-couple-portrait/) | 2026-12-28 |
+| [Ultra-Realistic South Indian Wedding Sindoor Ceremony AI Photo Editing Prompt](https://promptpins.in/prompt/ultra-realistic-south-indian-wedding-sindoor-ceremony-ai-photo-editing-prompt/) | 2026-12-28 |
+| [Misty Hill-Town Fashion Photorealistic Portrait AI Prompt \| Winter Style Editing](https://promptpins.in/prompt/misty-hill-town-fashion-photorealistic-portrait-ai-prompt-winter-style-editing/) | 2026-12-28 |
+| [Emerald Garden Saree AI Photo Prompt \| Realistic Saree Portrait](https://promptpins.in/prompt/emerald-garden-saree-ai-photo-prompt-realistic-saree-portrait/) | 2026-12-28 |
 | [Luxurious Cinematic Fantasy Portrait Prompt with Royal Purple Lehenga and Peacock](https://promptpins.in/prompt/luxurious-cinematic-fantasy-portrait-prompt-with-royal-purple-lehenga-and-peacock/) | 2026-12-28 |
 | [Lohri Festival Portrait Prompt: Family-Style AI Photo Editing with Diyas and Marigold Flowers](https://promptpins.in/prompt/lohri-festival-portrait-prompt-family-style-ai-photo-editing-with-diyas-and-marigold-flowers/) | 2026-12-28 |
-| [Lohri Festival AI Photo Prompt: Face Swap Til Gur Fire Celebration](https://promptpins.in/prompt/lohri-festival-ai-photo-prompt-face-swap-til-gur-fire-celebration/) | 2026-12-28 |
-| [Bhangra Dance Near Lohri Bonfire AI Photo Editing Prompt](https://promptpins.in/prompt/bhangra-dance-near-lohri-bonfire-ai-photo-editing-prompt/) | 2026-12-28 |
-| [AI Photo Editing Prompt: Turban Festive Portrait with Bonfire Bokeh and Golden Halo](https://promptpins.in/prompt/ai-photo-editing-prompt-turban-festive-portrait-with-bonfire-bokeh-and-golden-halo/) | 2026-12-28 |
-| [AI Photo Editing Prompt: Standing Beside Lohri Fire with Rewari and Popcorn](https://promptpins.in/prompt/ai-photo-editing-prompt-standing-beside-lohri-fire-with-rewari-and-popcorn/) | 2026-12-28 |
-| [AI Photo Editing Prompt: Lohri Bonfire Portrait with Black Kurta and Colourful Punjabi Jacket](https://promptpins.in/prompt/ai-photo-editing-prompt-lohri-bonfire-portrait-with-black-kurta-and-colourful-punjabi-jacket/) | 2026-12-28 |
-| [Hanuman Ji Golden Sunrise Himalayan Prompt for AI Image Generation](https://promptpins.in/prompt/hanuman-ji-golden-sunrise-himalayan-prompt-for-ai-image-generation/) | 2026-12-28 |
-| [Cinematic Orange Kite Flying Portrait Golden Hour Indian Terrace](https://promptpins.in/prompt/cinematic-orange-kite-flying-portrait-golden-hour-indian-terrace/) | 2026-12-28 |
-| [Realistic Indian Festive Portrait Prompt for Makar Sankranti AI Photo Editing](https://promptpins.in/prompt/realistic-indian-festive-portrait-prompt-for-makar-sankranti-ai-photo-editing/) | 2026-12-28 |
 <!-- LATEST_PROMPTS:END -->
 
 ---
