@@ -25,7 +25,7 @@ Browse the newest **10** of **242** tested prompts (full catalog in [LATEST-PROM
 | [New Year 2027 Ultra-Realistic Portrait Prompt \| AI Photo Editing](https://promptpins.in/prompt/new-year-2027-ultra-realistic-portrait-prompt-ai-photo-editing/) | 2026-12-29 |
 | [Ultra-Realistic Romantic Mirror Selfie AI Prompt with Face Preservation](https://promptpins.in/prompt/ultra-realistic-romantic-mirror-selfie-ai-prompt-with-face-preservation/) | 2026-12-29 |
 | [Winter Men Fashion Selfie Prompt Charcoal Overcoat Snow Mountain](https://promptpins.in/prompt/winter-men-fashion-selfie-prompt-charcoal-overcoat-snow-mountain/) | 2026-12-29 |
-| [Cinematic Mountain Road Drone Reveal AI Video Prompt (9:16)](https://promptpins.in/prompt/cinematic-slow-motion-mountain-road-drone-reveal-ai-video-prompt/) | 2026-12-29 |
+| [New Year 2027 Golden Fireworks Rooftop AI Video Prompt](https://promptpins.in/prompt/new-year-2027-golden-fireworks-rooftop-slow-motion-ai-video-prompt/) | 2026-12-29 |
 | [Cozy Rainy Cafe Window Steam AI Video Prompt (9:16 Loop)](https://promptpins.in/prompt/cozy-rainy-cafe-window-steam-neon-reflections-ai-video-prompt/) | 2026-12-29 |
 <!-- LATEST_PROMPTS:END -->
 
